@@ -1,4 +1,4 @@
-# Autonomous Event-Driven Agent Economy on Mantle (v2)
+# AgentFlow:Autonomous Event-Driven Agent Economy on Mantle
 
 An autonomous multi-agent DeFi system where an orchestrator detects mUSD deposits, stakes agents in MNT, waits for ZK finality, then dynamically hires specialized agents to optimize capital across Mantle DeFi protocols. Agents are paid from realized profit via x402 machine-to-machine payments, with MNT token incentives for performance.
 
@@ -7,8 +7,7 @@ An autonomous multi-agent DeFi system where an orchestrator detects mUSD deposit
 ## Quick start
 
 ```bash
-tar xzf mantle-agent-economy-v2.tar.gz
-cd mantle-agent-economy-v2
+cd agentflow
 npm install
 npx tsx src/index.ts        # run full demo
 npx tsx test/system.test.ts # run 49 unit tests
@@ -192,11 +191,18 @@ diagrams/                     # Architecture diagrams (SVG)
 
 - Connect to live Mantle RPC for real deposit detection
 - Integrate Succinct prover network API for actual SP1 proof tracking
-- Deploy smart contracts to Mantle testnet
+- Deploy smart contracts to Mantle testnet and Mainnet
+- Deploy real email notification
 - Add Telegram/Discord notification channel
 - Implement agent marketplace for competitive hiring
 - Add cross-chain bridging support for multi-L2 strategies
 - Build dashboard frontend with real-time position monitoring
+
+## AI TRANSPARENCY
+This project was developed assisted by AI (Claude LLM and Chatgpt Pro). Here is how AI was used:
+- System architecture - I proposed and designed the system architecture and AI helped with formatiing and generation of flow diagrams
+- Smart Contracts - I proposed and designed the contracts and AI helped execute the codebase.
+- Test Output - I wrote and specified the test output. AI helped generate the structure
 
 ---
 
